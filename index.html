@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зарядні Станції для Блекаутів в Україні | Гід та Порівняння</title>
+    <meta name="description" content="Гід з вибору портативних зарядних станцій в Україні для автономності під час блекаутів. Розрахунок ємності, вага, розміри та порівняння цін.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">BlackoutPower<span>UA</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#calculator">Калькулятор</a>
+                <a href="#comparison">Таблиця станцій</a>
+                <a href="#ergonomics">Вага & 5-й поверх</a>
+                <a href="#modular">Модульні рішення</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-badge">⚡ Актуальне порівняння цін та характеристик в Україні</div>
+                <h1>Портативні Зарядні Станції для Блекаутів</h1>
+                <p class="hero-subtitle">
+                    Розрахунок автономності для ноутбуків, смартфонів та освітлення на 1–7 днів. 
+                    Оцінка ваги для підйому пішки на 5-й поверх та реальні ціни маркетплейсів.
+                </p>
+                <div class="hero-actions">
+                    <a href="#calculator" class="btn btn-primary">Підбрати станцію</a>
+                    <a href="#comparison" class="btn btn-secondary">Порівняти ціни</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Calculator Section -->
+        <section id="calculator" class="section calculator-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Калькулятор Енергопотреби</h2>
+                    <p>Оберіть ваші прилади та очікувану тривалість блекауту для розрахунку необхідної ємності</p>
+                </div>
+
+                <div class="calculator-grid">
+                    <div class="calc-inputs-card">
+                        <h3>Прилади та Навантаження</h3>
+                        
+                        <div class="input-group">
+                            <label for="laptops">
+                                <span>💻 Ноутбуки (45 Вт)</span>
+                                <span class="val-display" id="laptops-val">1</span>
+                            </label>
+                            <input type="range" id="laptops" min="0" max="4" value="1">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phones">
+                                <span>📱 Смартфони (15 Вт)</span>
+                                <span class="val-display" id="phones-val">3</span>
+                            </label>
+                            <input type="range" id="phones" min="0" max="6" value="3">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="lights">
+                                <span>💡 Освітлення / Wi-Fi Роутер (15 Вт)</span>
+                                <span class="val-display" id="lights-val">1</span>
+                            </label>
+                            <input type="range" id="lights" min="0" max="5" value="1">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="days">
+                                <span>📅 Дні Блекауту (без мережі)</span>
+                                <span class="val-display" id="days-val">1</span>
+                            </label>
+                            <input type="range" id="days" min="1" max="7" value="1">
+                        </div>
+                    </div>
+
+                    <div class="calc-results-card">
+                        <h3>Результат Розрахунку</h3>
+                        <div class="result-metric">
+                            <span class="metric-label">Необхідна ємність батареї:</span>
+                            <span class="metric-value" id="calc-capacity">320 Вт·год</span>
+                        </div>
+                        <div class="result-metric">
+                            <span class="metric-label">Рекомендована потужність станції:</span>
+                            <span class="metric-value" id="calc-power">від 500 Вт</span>
+                        </div>
+                        
+                        <div class="recommendation-box" id="calc-recommendation">
+                            <div class="rec-title">Рекомендована категорія:</div>
+                            <div class="rec-desc">Вам підійде легка портативна станція вагою до 8-11 кг.</div>
+                        </div>
+
+                        <button class="btn btn-primary btn-block" id="btn-filter-recommended">Показати відповідні станції</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ergonomics & Carrying Section -->
+        <section id="ergonomics" class="section ergonomics-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Вага та Підйом пішки на 5-й Поверх</h2>
+                    <p>Класифікація ваги зарядних станцій під час відключень ліфтів</p>
+                </div>
+
+                <div class="ergonomics-grid">
+                    <div class="ergo-card level-easy">
+                        <div class="ergo-icon">🟢</div>
+                        <h3>До 8 кг</h3>
+                        <p class="ergo-weight">Легкі (EcoFlow River 2 Pro)</p>
+                        <p>Зручно переносити в одній руці як звичайну сумку. Підйом на 5 поверх відбудеться легко та без перепочинку.</p>
+                    </div>
+
+                    <div class="ergo-card level-optimal">
+                        <div class="ergo-icon">🟡</div>
+                        <h3>8 – 13 кг</h3>
+                        <p class="ergo-weight">Оптимальні (Delta 2, Fossibot F1200)</p>
+                        <p>Золота середина між ємністю (1000 Вт·год) та вагою. Двома руками піднімається на 5 поверх з 1 короткою зупинкою.</p>
+                    </div>
+
+                    <div class="ergo-card level-heavy">
+                        <div class="ergo-icon">🟠</div>
+                        <h3>14 – 17 кг</h3>
+                        <p class="ergo-weight">Важкі (Bluetti AC180)</p>
+                        <p>Максимально допустима вага для ручного підйому однією людиною. Потребує 2–3 зупинок під час підйому по сходах.</p>
+                    </div>
+
+                    <div class="ergo-card level-danger">
+                        <div class="ergo-icon">🔴</div>
+                        <h3>Понад 20 кг</h3>
+                        <p class="ergo-weight">Дуже важкі (Fossibot F2400)</p>
+                        <p>Не рекомендується піднімати по сходах самостійно. Високий ризик травми спини або падіння на темних сходах.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table Section -->
+        <section id="comparison" class="section comparison-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Порівняльна Таблиця Зарядних Станцій</h2>
+                    <p>Характеристики, вага, габарити та ціни на українських маркетплейсах (Hotline / Rozetka)</p>
+                </div>
+
+                <div class="table-controls">
+                    <div class="filter-group">
+                        <label>Максимальна вага:</label>
+                        <select id="weight-filter">
+                            <option value="all">Усі станції</option>
+                            <option value="easy">До 8 кг (Дуже легкі)</option>
+                            <option value="optimal">До 13 кг (Оптимальні 1000 Вт·год)</option>
+                            <option value="heavy">До 17 кг (Важкі)</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Сортувати за:</label>
+                        <select id="sort-by">
+                            <option value="weight-asc">Вагою (спочатку легші)</option>
+                            <option value="capacity-desc">Ємністю (спочатку більші)</option>
+                            <option value="price-asc">Ціною (спочатку дешевші)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Модель та Бренд</th>
+                                <th>Ємність</th>
+                                <th>Потужність</th>
+                                <th>Вага</th>
+                                <th>Габарити (ДхШхВ)</th>
+                                <th>Підйом на 5-й поверх</th>
+                                <th>Ціна в Україні</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stations-table-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modular Strategy Section -->
+        <section id="modular" class="section modular-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Модульні Рішення для Тривалих Блекаутів (3–7 Днів)</h2>
+                    <p>Як забезпечити високу автономність без необхідності піднімати 25-кілограмові станції</p>
+                </div>
+
+                <div class="modular-grid">
+                    <div class="modular-card">
+                        <div class="mod-badge">Рішення #1</div>
+                        <h3>Система з Додатковою Батареєю</h3>
+                        <p class="mod-desc">Замість купівлі однієї станції вагою 23 кг (наприклад Delta 2 Max), купується основна станція (12 кг) та додаткова батарея (9.5 кг).</p>
+                        <ul class="mod-list">
+                            <li>✔️ <strong>Сумарна ємність:</strong> 2048 Вт·год (2.5 доби роботи)</li>
+                            <li>✔️ <strong>Легке транспортування:</strong> Піднімається на 5 поверх за 2 окремі ходки</li>
+                            <li>✔️ <strong>Загальна вага:</strong> 12 кг + 9.5 кг</li>
+                        </ul>
+                    </div>
+
+                    <div class="modular-card">
+                        <div class="mod-badge">Рішення #2</div>
+                        <h3>Сонячна Панель на Балкон</h3>
+                        <p class="mod-desc">Складна сонячна панель потужністю 200 Вт вагою всього 4.5–6 кг є найкращим доповненням для блекаутів від 5 до 7 днів.</p>
+                        <ul class="mod-list">
+                            <li>✔️ <strong>Генерація:</strong> ~600–1000 Вт·год на день у сонячну погоду</li>
+                            <li>✔️ <strong>Необмежена автономність:</strong> Дозволяє не залежити від розкладу включення світла</li>
+                            <li>✔️ <strong>Ціна в Україні:</strong> ~11 000 – 16 000 ₴</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>© 2026 BlackoutPowerUA. Дані про ціни агреговано з маркетплейсів України (Hotline / Rozetka).</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
